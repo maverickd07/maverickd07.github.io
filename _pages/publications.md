@@ -6,7 +6,7 @@ nav: true
 nav_order: 2
 ---
 
-*The arXiv and PDF links will be available when the arXiv ID is added.*
+_The arXiv and PDF links will be available when the arXiv ID is added._
 
 <div class="publications">
 
