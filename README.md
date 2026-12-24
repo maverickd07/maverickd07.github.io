@@ -1,16 +1,28 @@
-# Daniel Weiyu Chen
+![Daniel Weiyu Chen — Research, publications and updates](.github/cover.svg)
 
-Academic homepage built with [al-folio](https://github.com/alshedivat/al-folio) and published at [maverickd07.github.io](https://maverickd07.github.io).
+<p align="center">
+  <a href="https://maverickd07.github.io/"><strong>Visit the site ↗</strong></a> &nbsp; · &nbsp;
+  <a href="_pages/about.md">Biography</a> &nbsp; · &nbsp;
+  <a href="_bibliography/papers.bib">Bibliography</a> &nbsp; · &nbsp;
+  <a href="_news/">News</a>
+</p>
 
-## Update the content
+**[Daniel Weiyu Chen](https://maverickd07.github.io/)** · Academic homepage
 
-| File                                  | What to update                               |
-| ------------------------------------- | -------------------------------------------- |
-| `_pages/about.md`                     | Biography                                    |
-| `_news/news-*.md`                     | Three news items and their dates             |
-| `assets/img/prof_pic.jpg`             | Profile photo                                |
-| `_bibliography/papers.bib`            | Final preprint BibTeX, arXiv ID, and PDF URL |
-| `assets/pdf/Daniel_Weiyu_Chen_CV.pdf` | CV PDF                                       |
-| `_data/socials.yml`                   | Google Scholar profile ID                    |
+This repository powers my personal site. The homepage brings together my research, recent updates and publications. The links below point to the source files behind each section.
 
-The **Deploy site** workflow builds the site on `main` and publishes it to `gh-pages`. The branch contains the static site and a `.nojekyll` marker. GitHub Pages serves it from `gh-pages` at `/(root)`.
+## Site guide
+
+| Section      | Source                                                                              |
+| :----------- | :---------------------------------------------------------------------------------- |
+| Introduction | [Biography](_pages/about.md) · [Profile photo](assets/img/prof_pic.jpg)             |
+| Research     | [Bibliography](_bibliography/papers.bib) · [CV](assets/pdf/Daniel_Weiyu_Chen_CV.pdf) |
+| Updates      | [Dated news entries](_news/)                                                        |
+| Profiles     | [Social links](_data/socials.yml)                                                   |
+
+<details>
+<summary><strong>Build and publication</strong></summary>
+
+The site uses [al-folio](https://github.com/alshedivat/al-folio) and Jekyll. The [deployment workflow](.github/workflows/deploy.yml) builds the source on `main` and publishes it to `gh-pages`. GitHub Pages serves the static site from the root of that branch with a `.nojekyll` marker.
+
+</details>
