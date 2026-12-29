@@ -1,6 +1,13 @@
 ---
 version: 1
 overrides:
+  _layouts/about.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _layouts/about.liquid
+    upstream_sha256: 2c28eb83b71fe65f252202c11f0b4a19a9b6f1faccdc870b4f91c4ea51d0c6f1
+    local_sha256: 3f1f04c1c1e8ef3ca4fe4121046737db77dd49ee9176c9f27f52137c36f941bd
+    acknowledged_at: "2026-12-30"
   assets/css/main.scss:
     owner: al_folio_core
     gem_version: 1.0.15
