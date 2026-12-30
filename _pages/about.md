@@ -8,6 +8,9 @@ profile:
   image: prof_pic.jpg
   image_alt: ""
   image_circular: true
+latest_posts:
+  enabled: true
+  limit: 3
 selected_papers: true
 social: true
 ---

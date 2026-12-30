@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://maverickd07.github.io/"><strong>Visit the site ↗</strong></a> &nbsp; · &nbsp;
   <a href="_pages/about.md">Biography</a> &nbsp; · &nbsp;
+  <a href="_posts/">Blog</a> &nbsp; · &nbsp;
   <a href="_bibliography/papers.bib">Bibliography</a> &nbsp; · &nbsp;
   <a href="_news/">News</a>
 </p>
@@ -17,9 +18,16 @@ This repository powers my personal site. The homepage brings together my researc
 | :----------- | :------------------------------------------------------------------------------------------------------------------------------------------ |
 | Introduction | [Biography](_pages/about.md) · [Profile photo](assets/img/prof_pic.jpg)                                                                     |
 | Research     | [Bibliography](_bibliography/papers.bib) · [Report](assets/pdf/Stings_That_Spread.pdf) · [Slides](assets/pdf/Stings_That_Spread_Slides.pdf) |
+| Blog         | [Posts](_posts/) · [Blog index](_pages/blog.md)                                                                                             |
 | CV           | [Web version](_pages/cv.md)                                                                                                                 |
 | Updates      | [Dated news entries](_news/)                                                                                                                |
 | Profiles     | [Social links](_data/socials.yml)                                                                                                           |
+
+## Writing a post
+
+Create a Markdown file in [`_posts/`](_posts/) named `YYYY-MM-DD-short-title.md`. Copy the opening block from [an existing post](_posts/2026-12-30-which-answers-should-a-model-study.md), keep `layout: post`, and update the title, date and description. Write the article below the second `---` line.
+
+Publishing to `main` updates the [blog](https://maverickd07.github.io/blog/), its yearly archive and the three most recent posts on the homepage. The site uses Rome time.
 
 ## Updating the site
 

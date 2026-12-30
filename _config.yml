@@ -130,6 +130,12 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
+jekyll-archives:
+  posts:
+    enabled: [year]
+    permalinks:
+      year: "/blog/:year/"
+
 # Pagination
 pagination:
   enabled: false
