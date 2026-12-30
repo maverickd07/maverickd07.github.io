@@ -6,11 +6,11 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Daniel
 middle_name: Weiyu
 last_name: Chen
-description: Academic homepage of Daniel Weiyu Chen, undergraduate at Bocconi University and HEC Paris.
+description: Daniel Weiyu Chen studies AI safety, multi-agent behavior and mechanistic interpretability at Bocconi University and HEC Paris.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Daniel Weiyu Chen, Bocconi University, HEC Paris
+keywords: Daniel Weiyu Chen, Bocconi University, HEC Paris, AI safety, multi-agent systems, mechanistic interpretability, Stings That Spread
 timezone: Europe/Rome
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: prof_pic.jpg

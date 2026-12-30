@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2026-12-08 00:01:00 +0100
+date: 2026-10-12 12:00:00 +0200
 inline: true
 ---
 
-**[News placeholder 3]** Add an announcement here.
+I released the [code and results](https://github.com/maverickd07/inward-learning-lab) from 11 Inward experiments on how language models connect facts and learn from their own answers.
