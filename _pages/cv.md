@@ -22,7 +22,11 @@ nav_order: 3
 
 I study how memory, prompt order and sampling affect the messages language model agents send. My work builds on the experiments in [_Stings That Spread_]({{ '/publications/' | relative_url }}#chen2026stings). In [Inward](https://github.com/maverickd07/inward-learning-lab), I use activation patching to test how models combine facts when answering multi-step questions.
 
-**Researcher, Bocconi AI & Neuroscience Student Association** · March 2026–present
+**Researcher, [Bocconi Students for Machine Learning](https://bsmachinelearning.com/)** · September 2026–present
+
+I work with other student researchers on how language models negotiate and how bargaining theory can help explain their choices.
+
+**Researcher, [Bocconi AI & Neuroscience Student Association](https://bainsa.ai/)** · March 2026–present
 
 In the Analysis Division, I led a team comparing two ways to explain predictions on 6,172 COMPAS records. We compared the coefficients of a sparse logistic regression with TreeSHAP explanations for XGBoost.
 
