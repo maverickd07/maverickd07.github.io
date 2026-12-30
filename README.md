@@ -13,19 +13,19 @@ This repository powers my personal site. The homepage brings together my researc
 
 ## Site guide
 
-| Section      | Source                                                                                |
-| :----------- | :------------------------------------------------------------------------------------ |
-| Introduction | [Biography](_pages/about.md) · [Profile photo](assets/img/prof_pic.jpg)               |
-| Research     | [Bibliography](_bibliography/papers.bib) · [Report and slides](assets/pdf/)           |
-| CV           | [Web version](_pages/cv.md) · [Downloadable PDF](assets/pdf/Daniel_Weiyu_Chen_CV.pdf) |
-| Updates      | [Dated news entries](_news/)                                                          |
-| Profiles     | [Social links](_data/socials.yml)                                                     |
+| Section      | Source                                                                                                                                      |
+| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------ |
+| Introduction | [Biography](_pages/about.md) · [Profile photo](assets/img/prof_pic.jpg)                                                                     |
+| Research     | [Bibliography](_bibliography/papers.bib) · [Report](assets/pdf/Stings_That_Spread.pdf) · [Slides](assets/pdf/Stings_That_Spread_Slides.pdf) |
+| CV           | [Web version](_pages/cv.md)                                                                                                                 |
+| Updates      | [Dated news entries](_news/)                                                                                                                |
+| Profiles     | [Social links](_data/socials.yml)                                                                                                           |
 
 ## Updating the site
 
 - Replace the photo and optionally add its description in [the About page](_pages/about.md) under `profile.image_alt`.
 - The report and slides for [Stings That Spread](https://apartresearch.com/sprints/projects/stings-that-spread-undercover-agents-mismeasure-and-propagate-collusion-among-llm-agents-6xm0) are the public sprint versions. If an arXiv version becomes available, add its identifier to the bibliography entry. Keep `selected = {true}` to feature it on About.
-- When updating the CV, replace the PDF under its existing filename and revise the [web version](_pages/cv.md).
+- Update the [CV page](_pages/cv.md) directly. GitHub Pages publishes the web version only.
 - To show the Google Scholar icon, uncomment `scholar_userid` in [the social links](_data/socials.yml) and enter your profile ID.
 
 <details>

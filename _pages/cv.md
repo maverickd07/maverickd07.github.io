@@ -7,8 +7,6 @@ nav: true
 nav_order: 3
 ---
 
-[**Download my CV (PDF)**]({{ '/assets/pdf/Daniel_Weiyu_Chen_CV.pdf' | relative_url }})
-
 ## Education
 
 **Bocconi University × HEC Paris** · 2025–2028 (expected)

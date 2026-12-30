@@ -203,6 +203,7 @@ include: [".nojekyll", "_pages"]
 exclude:
   - AGENTS.md
   - al-folio-upgrade-report.md
+  - assets/pdf/Daniel_Weiyu_Chen_CV.pdf
   - bin/
   - CLAUDE.md
   - Dockerfile
