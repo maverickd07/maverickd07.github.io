@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Which answers should a model study?
-date: 2026-12-30 12:27:00 +0100
+date: 2026-10-12 10:31:05 +0200
 description: Picking the most confident answers gave me about 82 more correct examples in a set of 432. How much did that help on a fresh test?
 ---
 

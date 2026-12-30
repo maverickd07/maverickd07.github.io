@@ -1,7 +1,7 @@
 ---
 layout: post
 title: The offer that went unanswered
-date: 2026-12-30 12:28:00 +0100
+date: 2026-12-24 21:26:08 +0100
 description: What happens at a new table when a language model remembers an invitation to cheat?
 og_image: /assets/img/publication_preview/stings-that-spread.png
 ---
