@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Daniel
 middle_name: Weiyu
 last_name: Chen
-description: Daniel Weiyu Chen studies AI safety, multi-agent behavior and mechanistic interpretability at Bocconi University and HEC Paris.
+description: Daniel Weiyu Chen is an undergraduate at Bocconi University and HEC Paris. His independent research focuses on AI safety and mechanistic interpretability.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
